@@ -282,3 +282,47 @@ label:hover {
 #themetoggle {
     z-index: 99;
 }
+
+.slider {
+    width: 805px;
+    margin: 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#slider {
+    display: flex;
+    width: 2415px;
+    animation-name: slider;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: 12s;
+}
+
+.slider img {
+    width: 805px;
+}
+
+@keyframes slider {
+    0% {
+        margin-left: 0px;
+    }
+    31% {
+        margin-left: 0px;
+    }
+    33% {
+        margin-left: -805px;
+    }
+    64% {
+        margin-left: -805px;
+    }
+    66% {
+        margin-left: -1610px;
+    }
+    98% {
+        margin-left: -1610px;
+    }
+    100% {
+        margin-left: 0px;
+    }
+}
